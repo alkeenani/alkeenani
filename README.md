@@ -1,319 +1,98 @@
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00E5FF&text=MOHAMED%20ALKENANI&height=100&fontSize=50"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Full+Stack+JavaScript+Developer;Crafting+Modern+Web+Experiences;React+%E2%9A%A1+Node.js+%E2%9A%A1+MongoDB;Learning+Every+Day"/>
-
-</div>
-
-<table align="center">
-<tr>
-<td>
-
-### 👨‍💻 About Me
-
-- 🇪🇬 Based in Egypt
-- 🚀 MERN Stack Developer
-- 💡 Passionate about Web Development
-- 🧠 Problem Solver
-- 📚 Learning Every Day
-- ☕ Coffee + Music + Code
-
-</td>
-
-<td>
-
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="280" align="center">
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=alkeenani&label=VISITORS&style=for-the-badge&color=06B6D4"/>
-
-</div>
-<div align="left">
-
-<h2>
-  <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="32" valign="middle"/>
-  <span valign="middle">Developer Console</span>
-</h2>
-
-</div>
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2200&pause=900&color=22C55E&center=true&width=650&lines=Starting+Developer+Environment...;Loading+React...;Connecting+Node.js...;Connecting+MongoDB...;System+Ready"/>
-
-</div>
-
-```console
-┌──────────────────────────────────────────────────────────────┐
-│  MohamedOS v3.0                                              │
-├──────────────────────────────────────────────────────────────┤
-
-$ whoami
-Mohamed Alkenani
-
-$ role
-Full Stack JavaScript Developer
-
-$ location
-Egypt 🇪🇬
-
-$ tech-stack
-
-✔ HTML5
-✔ CSS3
-✔ JavaScript
-✔ React.js
-✔ Node.js
-✔ Express.js
-✔ MongoDB
-
-$ currently-learning
-
-▶ Advanced React
-▶ Backend Architecture
-▶ REST APIs
-
-$ hobbies
-
-☕ Coffee
-💻 Coding
-🧩 Problem Solving
-📖 Learning New Technologies
-
-$ npm run dev
-
-✔ React Started
-✔ Express Running
-✔ MongoDB Connected
-
-Server running at:
-http://localhost:3000 🚀
-
-└──────────────────────────────────────────────────────────────┘
-```
-
-## ⚡ Developer Status
-
-<div align="center">
-
-| 💻 Coding | 📚 Learning | 🚀 Building | ☕ Coffee |
-|:---------:|:-----------:|:-----------:|:---------:|
-| ████████░░ 80% | ██████████ 100% | ███████░░░ 70% | ██████████ ∞ |
-
-</div>
-
-## ⚡ Tech Arsenal
-
-<div align="center">
-
-## 🎨 Front-End
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,vite&theme=dark"/>
-
-<br><br>
-
-## ⚙️ Back-End
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,npm,postman&theme=dark"/>
-
-<br><br>
-
-## 🛠 Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,cpp,linux,windows&theme=dark"/>
-
-</div>
-
-# 🚀 Daily Workflow
-
-```text
-☕ Coffee
-     │
-     ▼
-💡 Idea
-     │
-     ▼
-⌨️ Code
-     │
-     ▼
-🐛 Debug
-     │
-     ▼
-🚀 Deploy
-     │
-     ▼
-😎 Repeat
-```
-
-
-## 📊 GitHub Dashboard
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=alkeenani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=alkeenani&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=alkeenani&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alkeenani&theme=tokyo-night&hide_border=true&radius=12"/>
-
-</div>
-
-## 🎯 Current Status
-
-<div align="center">
-
-| 🚀 Working On | 📚 Learning | 🎯 Goal |
-|:-------------:|:-----------:|:-------:|
-| MERN Projects | Advanced React & Backend | Become Full Stack Engineer |
-
-</div>
-
-<br>
-
-```text
-██████████████████████████████████████████
-
-💻 Coding.............. 92%
-
-📚 Learning........... 100%
-
-🚀 Building Projects.. 85%
-
-🧠 Problem Solving.... 90%
-
-☕ Coffee Level........ ∞
-
-██████████████████████████████████████████
-```
-
-## 💡 Developer Mindset
-
-<div align="center">
-
-> **"Code is like humor. When you have to explain it, it's bad."**
-
-— Cory House
-
-</div>
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/alkeenani/Guess-The-Word-Game">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=alkeenani&repo=Guess-The-Word-Game&theme=tokyonight&hide_border=true"/>
-
-</a>
-
-</div>
-
----
-
-### 🎮 Guess The Word Game
-
-```yaml
-Type:
-  Front-End Project
-
-Built With:
-  - HTML
-  - CSS
-  - JavaScript
-
-Features:
-  - Random Word Generator
-  - Dynamic Game Logic
-  - Input Validation
-  - Modern UI
-```
-
-# 📂 What I Build
-
-<div align="center">
-
-| 🌐 Web Apps | ⚙ Backend | 🎮 JavaScript |
-|:----------:|:---------:|:-------------:|
-| React.js | Express.js | Games |
-| Responsive UI | REST APIs | DOM Projects |
-| MERN Stack | Authentication | Logic Projects |
-
-</div>
-
-## 🐍 Contribution Snake
-
 <div align="center">
 
 <picture>
-
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake-dark.svg">
-
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake.svg">
-
-<img src="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake.svg"/>
-
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+  <img alt="MOHAMED ALKENANI - MERN Stack Developer" src="profile/cards/header-dark.svg" width="100%">
 </picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
+  <img alt="About me" src="profile/cards/about-dark.svg" width="100%">
+</picture>
 
-## 🌍 Connect With Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
+  <img alt="Tech stack" src="profile/cards/stack-dark.svg" width="100%">
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+  <img alt="GitHub stats" src="profile/cards/stats-dark.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+  <img alt="Top languages" src="profile/cards/languages-dark.svg" width="49%">
+</picture>
 
-<div align="center">
-<br>
-<a href="mailto:mohamedalkenanimohamed@gmail.com">
-<img src="https://img.shields.io/badge/📧%20Email-Contact%20Me-0ea5e9?style=for-the-badge"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg">
+  <img alt="Featured projects" src="profile/cards/projects-dark.svg" width="100%">
+</picture>
 
-<a href="https://www.linkedin.com/in/mohamed-alkenani-a86189370/">
-<img src="https://img.shields.io/badge/💼%20LinkedIn-Professional-2563eb?style=for-the-badge"/>
-</a>
+<a href="https://github.com/alkeenani/My-Portfolio"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
+  <img alt="My-Portfolio" src="profile/cards/project-1-dark.svg" width="49%">
+</picture></a>
+<a href="https://github.com/alkeenani/al-alamy-restaurant"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
+  <img alt="al-alamy-restaurant" src="profile/cards/project-2-dark.svg" width="49%">
+</picture></a>
 
-<a href="https://t.me/mhmedalkenani">
-<img src="https://img.shields.io/badge/💬%20Telegram-Message%20Me-06b6d4?style=for-the-badge"/>
-</a>
+<a href="https://github.com/alkeenani/Guess-The-Word-Game"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
+  <img alt="Guess-The-Word-Game" src="profile/cards/project-3-dark.svg" width="49%">
+</picture></a>
+<a href="https://github.com/alkeenani/Typing-Speed-Test-Game"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
+  <img alt="Typing-Speed-Test-Game" src="profile/cards/project-4-dark.svg" width="49%">
+</picture></a>
 
-<a href="https://www.instagram.com/mhmed_77_7">
-<img src="https://img.shields.io/badge/📷%20Instagram-Follow-E1306C?style=for-the-badge"/>
-</a>
+<a href="https://github.com/alkeenani/Memory-Game"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-5-light.svg">
+  <img alt="Memory-Game" src="profile/cards/project-5-dark.svg" width="49%">
+</picture></a>
+<a href="https://github.com/alkeenani/Expense-Tracker"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-6-light.svg">
+  <img alt="Expense-Tracker" src="profile/cards/project-6-dark.svg" width="49%">
+</picture></a>
 
-</div>
+<a href="https://www.linkedin.com/in/mohamed-alkenani-a86189370/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg">
+  <img alt="LinkedIn" src="profile/cards/link-linkedin-dark.svg" width="24%">
+</picture></a>
+<a href="mailto:mohamedalkenanimohamed@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg">
+  <img alt="Email" src="profile/cards/link-email-dark.svg" width="24%">
+</picture></a>
+<a href="https://t.me/mhmedalkenani"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-telegram-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-telegram-light.svg">
+  <img alt="Telegram" src="profile/cards/link-telegram-dark.svg" width="24%">
+</picture></a>
+<a href="https://www.instagram.com/mhmed_77_7"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg">
+  <img alt="Instagram" src="profile/cards/link-instagram-dark.svg" width="24%">
+</picture></a>
 
-<div align="center">
-
-### 🤝 Open to Collaboration • Freelance • Open Source
-
-</div>
-
-<div align="center">
-
-
-
-## ⭐ Thanks For Visiting
-
-### Happy Coding 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=gradient&customColorList=12,20,24"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
+  <img alt="Thanks for visiting" src="profile/cards/footer-dark.svg" width="100%">
+</picture>
 
 </div>

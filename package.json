@@ -1,0 +1,1 @@
+{"name":"alkeenani-profile","private":true,"scripts":{"preview":"node -e \"console.log('Open preview.html in a browser')\"","render":"node profile/render.mjs"},"type":"module"}

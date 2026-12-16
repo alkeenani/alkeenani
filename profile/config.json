@@ -1,0 +1,151 @@
+{
+  "about": [
+    "MERN Stack Developer based in Egypt",
+    "Information Systems student, Sadat City University (2024-2028)",
+    "DEPI React Frontend Web Developer track graduate",
+    "Building web apps with React, Node.js, Express and MongoDB",
+    "Open to collaboration, freelance and open source"
+  ],
+  "dataNote": "Stats and languages verified from the GitHub account on 2026-12-16. Language share is by primary language across public repositories with a detected language.",
+  "languages": [
+    {
+      "color": "#F1E05A",
+      "name": "JavaScript",
+      "percent": 47
+    },
+    {
+      "color": "#A074C4",
+      "name": "CSS",
+      "percent": 27
+    },
+    {
+      "color": "#E34C26",
+      "name": "HTML",
+      "percent": 17
+    },
+    {
+      "color": "#3178C6",
+      "name": "TypeScript",
+      "percent": 3
+    },
+    {
+      "color": "#4F5D95",
+      "name": "PHP",
+      "percent": 3
+    },
+    {
+      "color": "#F34B7D",
+      "name": "C++",
+      "percent": 3
+    }
+  ],
+  "links": [
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "sub": "mohamed-alkenani",
+      "url": "https://www.linkedin.com/in/mohamed-alkenani-a86189370/"
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "sub": "Contact me",
+      "url": "mailto:mohamedalkenanimohamed@gmail.com"
+    },
+    {
+      "key": "telegram",
+      "label": "Telegram",
+      "sub": "@mhmedalkenani",
+      "url": "https://t.me/mhmedalkenani"
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram",
+      "sub": "@mhmed_77_7",
+      "url": "https://www.instagram.com/mhmed_77_7"
+    }
+  ],
+  "location": "Egypt",
+  "name": "MOHAMED ALKENANI",
+  "projects": [
+    {
+      "description": "Interactive portfolio with React, TypeScript and Firebase: admin dashboard, English/Arabic RTL, dark and light themes.",
+      "meta": "TypeScript · React · Firebase · ★ 1",
+      "name": "My-Portfolio",
+      "url": "https://github.com/alkeenani/My-Portfolio"
+    },
+    {
+      "description": "Restaurant menu and online ordering platform: Arabic RTL, cart, WhatsApp checkout and an admin dashboard. Live on Vercel.",
+      "meta": "JavaScript · Live demo",
+      "name": "al-alamy-restaurant",
+      "url": "https://github.com/alkeenani/al-alamy-restaurant"
+    },
+    {
+      "description": "Browser word game with a random word generator, dynamic game logic and input validation.",
+      "meta": "HTML · CSS · JavaScript",
+      "name": "Guess-The-Word-Game",
+      "url": "https://github.com/alkeenani/Guess-The-Word-Game"
+    },
+    {
+      "description": "JavaScript browser game for testing and improving typing speed.",
+      "meta": "JavaScript",
+      "name": "Typing-Speed-Test-Game",
+      "url": "https://github.com/alkeenani/Typing-Speed-Test-Game"
+    },
+    {
+      "description": "JavaScript memory matching game built with DOM logic and a responsive interface.",
+      "meta": "JavaScript",
+      "name": "Memory-Game",
+      "url": "https://github.com/alkeenani/Memory-Game"
+    },
+    {
+      "description": "Expense tracking project, one of the latest additions to the profile.",
+      "meta": "Updated Nov 2026",
+      "name": "Expense-Tracker",
+      "url": "https://github.com/alkeenani/Expense-Tracker"
+    }
+  ],
+  "role": "MERN Stack Developer",
+  "stack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Redux",
+    "Tailwind",
+    "Vite",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Firebase",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "C++"
+  ],
+  "stats": [
+    {
+      "label": "Repos",
+      "value": 40
+    },
+    {
+      "label": "Followers",
+      "value": 3
+    },
+    {
+      "label": "Following",
+      "value": 1
+    },
+    {
+      "label": "Stars",
+      "value": 1
+    },
+    {
+      "label": "Joined",
+      "value": 2025
+    }
+  ],
+  "tagline": "Modern web experiences with React, Node.js and MongoDB.",
+  "username": "alkeenani"
+}

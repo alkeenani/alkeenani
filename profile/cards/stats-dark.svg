@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="320" viewBox="0 0 630 320" role="img" aria-label="GitHub stats">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.rise{animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.rise,.pulse{animation:none}}
+</style>
+<rect width="630" height="320" rx="18" fill="#0F1B2D" stroke="#1E3A52" stroke-width="2"/>
+<text x="40" y="54" font-size="27" fill="#22D3EE" font-weight="bold">GitHub Stats</text>
+<g class="rise" style="animation-delay:0.00s">
+<rect x="56" y="155" width="64" height="95" rx="8" fill="#22D3EE"/>
+<text x="88" y="143" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">40</text>
+<text x="88" y="282" font-size="15" fill="#8BA3BF" text-anchor="middle">Repos</text>
+</g>
+<g class="rise" style="animation-delay:0.10s">
+<rect x="168" y="192" width="64" height="58" rx="8" fill="#38BDF8"/>
+<text x="200" y="180" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">3</text>
+<text x="200" y="282" font-size="15" fill="#8BA3BF" text-anchor="middle">Followers</text>
+</g>
+<g class="rise" style="animation-delay:0.20s">
+<rect x="280" y="203" width="64" height="47" rx="8" fill="#38BDF8"/>
+<text x="312" y="191" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">1</text>
+<text x="312" y="282" font-size="15" fill="#8BA3BF" text-anchor="middle">Following</text>
+</g>
+<g class="rise" style="animation-delay:0.30s">
+<rect x="392" y="203" width="64" height="47" rx="8" fill="#38BDF8"/>
+<text x="424" y="191" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">1</text>
+<text x="424" y="282" font-size="15" fill="#8BA3BF" text-anchor="middle">Stars</text>
+</g>
+<g class="rise" style="animation-delay:0.40s">
+<rect x="504" y="94" width="64" height="156" rx="8" fill="#38BDF8"/>
+<text x="536" y="82" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">2025</text>
+<text x="536" y="282" font-size="15" fill="#8BA3BF" text-anchor="middle">Joined</text>
+</g>
+</svg>

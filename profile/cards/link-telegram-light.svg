@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="120" viewBox="0 0 300 120" role="img" aria-label="Telegram">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.rise{animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.rise,.pulse{animation:none}}
+</style>
+<rect width="300" height="120" rx="18" fill="#FFFFFF" stroke="#C7DCEC" stroke-width="2"/>
+<g class="rise" style="animation-delay:0.16s">
+<rect x="28" y="28" width="20" height="20" rx="6" fill="#0284C7"/>
+<text x="62" y="48" font-size="26" fill="#0B2239" font-weight="bold">Telegram</text>
+<text x="28" y="92" font-size="19" fill="#4B6478" >@mhmedalkenani</text>
+</g>
+</svg>
