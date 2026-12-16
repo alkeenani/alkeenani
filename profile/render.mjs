@@ -171,6 +171,22 @@ ${txt(28, 92, l.sub, 19, t.muted)}
   return svg(300, 120, t, body, l.label);
 }
 
+
+function focus(t) {
+  const cols = cfg.focus.map((f, i) => {
+    const x = 64 + i * 400;
+    const lines = f.lines.map((l, j) => txt(x, 132 + j * 34, '▸ ' + l, 20, t.muted)).join('\n');
+    return `<g class="rise" style="animation-delay:${(i * 0.12).toFixed(2)}s">
+<rect x="${x}" y="52" width="18" height="18" rx="5" fill="${i === 1 ? t.green : t.accent}"/>
+${txt(x + 32, 68, f.title, 25, t.text, 'font-weight="bold"')}
+${lines}
+</g>`;
+  }).join('\n');
+  const body = `${cols}
+${txt(64, 238, cfg.quote, 20, t.accent2)}`;
+  return svg(1280, 270, t, body, 'Current focus');
+}
+
 function footer(t) {
   const body = `<g class="rise">
 ${txt(64, 66, '$ git push origin main', 26, t.green, 'font-weight="bold"')}
@@ -181,7 +197,7 @@ ${squares(880, 36, 12, 3, 24, 7, t, 42)}`;
 }
 
 const cards = [
-  ['header', header], ['about', about], ['stack', stack],
+  ['header', header], ['about', about], ['focus', focus], ['stack', stack],
   ['stats', stats], ['languages', languages], ['projects', projectsHeading],
   ...cfg.projects.map((p, i) => [`project-${i + 1}`, t => project(p, t, i)]),
   ...cfg.links.map((l, i) => [`link-${l.key}`, t => linkCard(l, t, i)]),
@@ -215,6 +231,8 @@ ${pic('header', cfg.name + ' - ' + cfg.role)}
 
 ${pic('about', 'About me')}
 
+${pic('focus', 'Current focus')}
+
 ${pic('stack', 'Tech stack')}
 
 ${pic('stats', 'GitHub stats', '49%')}
@@ -223,6 +241,12 @@ ${pic('languages', 'Top languages', '49%')}
 ${pic('projects', 'Featured projects')}
 
 ${projectRows.join('\n\n')}
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
 ${linkRow}
 

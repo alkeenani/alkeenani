@@ -13,6 +13,12 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/focus-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/focus-light.svg">
+  <img alt="Current focus" src="profile/cards/focus-dark.svg" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
   <img alt="Tech stack" src="profile/cards/stack-dark.svg" width="100%">
@@ -67,6 +73,12 @@
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-6-light.svg">
   <img alt="Expense-Tracker" src="profile/cards/project-6-dark.svg" width="49%">
 </picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/alkeenani/alkeenani/gh-pages/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
 <a href="https://www.linkedin.com/in/mohamed-alkenani-a86189370/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg">

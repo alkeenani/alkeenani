@@ -147,5 +147,29 @@
     }
   ],
   "tagline": "Modern web experiences with React, Node.js and MongoDB.",
-  "username": "alkeenani"
+  "username": "alkeenani",
+  "focus": [
+    {
+      "title": "Currently building",
+      "lines": [
+        "MERN stack projects",
+        "React front-ends with real data"
+      ]
+    },
+    {
+      "title": "Currently learning",
+      "lines": [
+        "Advanced React",
+        "Backend architecture & REST APIs"
+      ]
+    },
+    {
+      "title": "Goal",
+      "lines": [
+        "Full Stack Engineer",
+        "Open to collaboration & freelance"
+      ]
+    }
+  ],
+  "quote": "\"Code is like humor. When you have to explain it, it's bad.\" — Cory House"
 }
