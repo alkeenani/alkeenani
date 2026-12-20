@@ -15,8 +15,8 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <text x="88" y="282" font-size="15" fill="#4B6478" text-anchor="middle">Repos</text>
 </g>
 <g class="rise" style="animation-delay:0.10s">
-<rect x="168" y="192" width="64" height="58" rx="8" fill="#0891B2"/>
-<text x="200" y="180" font-size="26" fill="#0B2239" text-anchor="middle" font-weight="bold">3</text>
+<rect x="168" y="189" width="64" height="61" rx="8" fill="#0891B2"/>
+<text x="200" y="177" font-size="26" fill="#0B2239" text-anchor="middle" font-weight="bold">4</text>
 <text x="200" y="282" font-size="15" fill="#4B6478" text-anchor="middle">Followers</text>
 </g>
 <g class="rise" style="animation-delay:0.20s">
