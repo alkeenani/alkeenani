@@ -20,8 +20,8 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <text x="200" y="282" font-size="15" fill="#8BA3BF" text-anchor="middle">Followers</text>
 </g>
 <g class="rise" style="animation-delay:0.20s">
-<rect x="280" y="203" width="64" height="47" rx="8" fill="#38BDF8"/>
-<text x="312" y="191" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">1</text>
+<rect x="280" y="197" width="64" height="53" rx="8" fill="#38BDF8"/>
+<text x="312" y="185" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">2</text>
 <text x="312" y="282" font-size="15" fill="#8BA3BF" text-anchor="middle">Following</text>
 </g>
 <g class="rise" style="animation-delay:0.30s">
