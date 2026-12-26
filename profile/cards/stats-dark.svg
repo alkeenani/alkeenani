@@ -11,7 +11,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <text x="40" y="54" font-size="27" fill="#22D3EE" font-weight="bold">GitHub Stats</text>
 <g class="rise" style="animation-delay:0.00s">
 <rect x="56" y="155" width="64" height="95" rx="8" fill="#22D3EE"/>
-<text x="88" y="143" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">40</text>
+<text x="88" y="143" font-size="26" fill="#E6F1FF" text-anchor="middle" font-weight="bold">41</text>
 <text x="88" y="282" font-size="15" fill="#8BA3BF" text-anchor="middle">Repos</text>
 </g>
 <g class="rise" style="animation-delay:0.10s">

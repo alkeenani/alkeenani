@@ -6,16 +6,16 @@
     "Building web apps with React, Node.js, Express and MongoDB",
     "Open to collaboration, freelance and open source"
   ],
-  "dataNote": "Stats and languages auto-refreshed from the GitHub API; last fetch 2026-12-25. Language share is by primary language across public repositories with a detected language.",
+  "dataNote": "Stats and languages auto-refreshed from the GitHub API; last fetch 2026-12-26. Language share is by primary language across public repositories with a detected language.",
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 49,
+      "percent": 50,
       "color": "#F1E05A"
     },
     {
       "name": "CSS",
-      "percent": 26,
+      "percent": 25,
       "color": "#A074C4"
     },
     {
@@ -127,7 +127,7 @@
   "stats": [
     {
       "label": "Repos",
-      "value": 40
+      "value": 41
     },
     {
       "label": "Followers",
